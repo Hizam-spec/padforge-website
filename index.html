@@ -1,212 +1,182 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Padforge - Custom PlayStation Controllers</title>
-  <link rel="stylesheet" href="styles.css" />
+
+<title>Pad Forge | Gaming Store UAE</title>
+
+<link rel="stylesheet" href="style.css">
+
 </head>
+
+
 <body>
-  <!-- Navbar -->
-  <nav class="navbar">
-    <div class="container nav-content">
-      <a href="#" class="nav-logo" onclick="showPage('home')">PADFORGE<span class="text-gradient">.</span></a>
-      <div class="nav-links">
-        <a href="#" class="nav-link" onclick="showPage('configurator')">Controllers</a>
-        <a href="#" class="nav-link" onclick="showPage('configurator')">Consoles</a>
-        <a href="#" class="nav-link text-gradient" onclick="showPage('configurator')">Build Your Own</a>
-      </div>
-      <div class="nav-actions">
-        <button class="btn-primary" onclick="alert('Cart is currently empty!')">Cart (0)</button>
-      </div>
-    </div>
-  </nav>
 
-  <main>
-    <!-- Home Page View -->
-    <div id="page-home" class="page-view active">
-      <section class="hero">
-        <div class="container">
-          <h1 class="hero-title">Your Controller.<br/><span class="text-gradient">Your Rules.</span></h1>
-          <p class="hero-subtitle">Build a completely custom PlayStation controller or console skin that matches your setup. Premium quality, built for victory.</p>
-          <div class="hero-buttons">
-            <button class="btn-primary" onclick="showPage('configurator')">Start Customizing</button>
-          </div>
-        </div>
-      </section>
 
-      <section class="trust-bar">
-        <div class="container trust-grid">
-          <div>🚚 Free Shipping Over $150</div>
-          <div>🛡️ Lifetime Warranty on Craftsmanship</div>
-          <div>🔄 30-Day Returns</div>
-          <div>🔒 Secure Checkout</div>
-        </div>
-      </section>
+<header>
 
-      <section class="container products-section">
-        <h2 class="section-title">Bestsellers</h2>
-        <div class="grid grid-cols-4">
-          <div class="product-card" onclick="showPage('configurator')">
-            <div class="product-img-placeholder" style="background: linear-gradient(45deg, #111, #00f0ff22);">
-              <span class="placeholder-text">PS5 Neon Edge</span>
-            </div>
-            <div class="product-info">
-              <h3>PS5 Neon Edge Pro</h3>
-              <p class="price">$179.99</p>
-              <button class="btn-secondary w-100">Customize</button>
-            </div>
-          </div>
-          <div class="product-card" onclick="showPage('configurator')">
-            <div class="product-img-placeholder" style="background: linear-gradient(45deg, #111, #ff003c22);">
-              <span class="placeholder-text">PS4 Stealth</span>
-            </div>
-            <div class="product-info">
-              <h3>PS4 Stealth Black</h3>
-              <p class="price">$129.99</p>
-              <button class="btn-secondary w-100">Customize</button>
-            </div>
-          </div>
-          <div class="product-card" onclick="showPage('configurator')">
-            <div class="product-img-placeholder" style="background: linear-gradient(45deg, #111, #fff2);">
-              <span class="placeholder-text">PS5 Glacier</span>
-            </div>
-            <div class="product-info">
-              <h3>PS5 Glacier White</h3>
-              <p class="price">$149.99</p>
-              <button class="btn-secondary w-100">Customize</button>
-            </div>
-          </div>
-          <div class="product-card" onclick="showPage('configurator')">
-            <div class="product-img-placeholder" style="background: linear-gradient(45deg, #111, #ffd70022);">
-              <span class="placeholder-text">24k Gold Edition</span>
-            </div>
-            <div class="product-info">
-              <h3>PS5 24k Gold</h3>
-              <p class="price">$249.99</p>
-              <button class="btn-secondary w-100">Customize</button>
-            </div>
-          </div>
-        </div>
-      </section>
+<div class="logo">
+PAD <span>FORGE</span>
+</div>
 
-      <section class="how-it-works">
-        <div class="container">
-          <h2 class="section-title" style="text-align: center;">How It Works</h2>
-          <div class="grid grid-cols-4 steps-grid">
-            <div>
-              <div class="step-num text-gradient">01</div>
-              <h3>Choose Base</h3>
-              <p>Select your device (PS5 or PS4).</p>
-            </div>
-            <div>
-              <div class="step-num" style="color: var(--accent-secondary)">02</div>
-              <h3>Customize Design</h3>
-              <p>Pick colors, buttons, and engraving.</p>
-            </div>
-            <div>
-              <div class="step-num text-gradient">03</div>
-              <h3>We Build It</h3>
-              <p>Hand-assembled by expert techs.</p>
-            </div>
-            <div>
-              <div class="step-num" style="color: var(--accent-secondary)">04</div>
-              <h3>Ships Fast</h3>
-              <p>Delivered to your door in 5 days.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
 
-    <!-- Configurator Page View -->
-    <div id="page-configurator" class="page-view">
-      <div class="container config-container">
-        
-        <!-- Left Side: Options -->
-        <div class="config-options">
-          <button class="btn-secondary" onclick="showPage('home')" style="margin-bottom: 2rem;">&larr; Back to Home</button>
-          
-          <h2 class="section-title">Build Your Controller</h2>
-          
-          <div class="step-group">
-            <h3>1. Device Base</h3>
-            <div class="grid grid-cols-2">
-              <div class="option-card active" onclick="selectDevice('ps5', 69.99, this)">
-                <strong>PS5 DualSense</strong><br/>$69.99
-              </div>
-              <div class="option-card" onclick="selectDevice('ps4', 59.99, this)">
-                <strong>PS4 DualShock</strong><br/>$59.99
-              </div>
-            </div>
-          </div>
+<nav>
 
-          <div class="step-group">
-            <h3>2. Base Color</h3>
-            <div class="color-grid">
-              <div class="color-swatch active" style="background: #111;" onclick="selectBaseColor('Obsidian Black', '#111', 0, this)"></div>
-              <div class="color-swatch" style="background: #fff;" onclick="selectBaseColor('Glacier White', '#fff', 0, this)"></div>
-              <div class="color-swatch" style="background: #00f0ff;" onclick="selectBaseColor('Neon Edge', '#00f0ff', 15, this)"></div>
-              <div class="color-swatch" style="background: #ff003c;" onclick="selectBaseColor('Crimson', '#ff003c', 15, this)"></div>
-            </div>
-            <p id="base-color-label" class="color-label">Obsidian Black (+$0.00)</p>
-          </div>
+<a href="index.html">Home</a>
 
-          <div class="step-group">
-            <h3>3. Accent Color (Buttons)</h3>
-            <div class="color-grid">
-              <div class="color-swatch" style="background: #111;" onclick="selectAccentColor('Obsidian Black', '#111', 0, this)"></div>
-              <div class="color-swatch" style="background: #fff;" onclick="selectAccentColor('Glacier White', '#fff', 0, this)"></div>
-              <div class="color-swatch active" style="background: #00f0ff;" onclick="selectAccentColor('Neon Edge', '#00f0ff', 0, this)"></div>
-              <div class="color-swatch" style="background: #ff003c;" onclick="selectAccentColor('Crimson', '#ff003c', 0, this)"></div>
-            </div>
-            <p id="accent-color-label" class="color-label">Neon Edge (+$0.00)</p>
-          </div>
+<a href="shop.html">Shop</a>
 
-          <div class="step-group">
-            <h3>4. Custom Engraving (+$20)</h3>
-            <input type="text" id="engraving-input" class="engraving-input" placeholder="Enter gamertag..." maxlength="15" onkeyup="updatePreview()" />
-          </div>
+<a href="cart.html">🛒 Cart</a>
 
-        </div>
+</nav>
 
-        <!-- Right Side: Preview & Price -->
-        <div class="config-sidebar">
-          <h3>Live Preview</h3>
-          
-          <div class="preview-box">
-            <div id="preview-base" class="preview-layer"></div>
-            <div id="preview-accent" class="preview-layer-accent"></div>
-            <div id="preview-text" class="preview-text">PS5</div>
-            <div id="preview-engraving" class="preview-engraving"></div>
-          </div>
 
-          <div class="summary">
-            <h3>Build Summary</h3>
-            <ul class="summary-list">
-              <li><span id="summary-device">PS5 DualSense</span> <span id="price-device">$69.99</span></li>
-              <li><span id="summary-base">Base: Obsidian Black</span> <span id="price-base">$0.00</span></li>
-              <li><span id="summary-accent">Accents: Neon Edge</span> <span id="price-accent">$0.00</span></li>
-              <li id="summary-engraving-row" style="display:none;"><span>Engraving</span> <span>$20.00</span></li>
-            </ul>
-            <div class="total-row">
-              <span>Total:</span>
-              <span id="total-price" class="text-gradient">$69.99</span>
-            </div>
-            <button class="btn-primary w-100" style="margin-top: 1rem;" onclick="alert('Added to cart! (Demo mode)')">Add to Cart</button>
-          </div>
-        </div>
+</header>
 
-      </div>
-    </div>
-  </main>
 
-  <footer class="footer">
-    <div class="container" style="text-align: center; color: var(--text-secondary);">
-      <p>&copy; 2026 Padforge. All rights reserved.</p>
-    </div>
-  </footer>
 
-  <script src="app.js"></script>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
+FORGE YOUR<br>
+ULTIMATE SETUP
+</h1>
+
+<p>
+Premium gaming gear & custom controllers in UAE
+</p>
+
+<a href="shop.html">
+<button>
+Explore Products
+</button>
+</a>
+
+</div>
+
+
+<div class="controller">
+
+🎮
+
+</div>
+
+
+</section>
+
+
+</section>
+<section class="showcase">
+
+<h2>
+Featured Gaming Gear
+</h2>
+<section class="home-products">
+
+<h2>
+Latest Products
+</h2>
+
+<div class="products" id="homeProducts">
+
+</div>
+
+</section>
+
+<div class="showcase-box">
+
+
+<div class="glow-card">
+🎮
+<h3>Custom Controllers</h3>
+<p>Unique designs built for gamers.</p>
+</div>
+
+
+<div class="glow-card">
+⌨️
+<h3>Gaming Setup</h3>
+<p>Upgrade your battle station.</p>
+</div>
+
+
+<div class="glow-card">
+⚡
+<h3>Performance Gear</h3>
+<p>Designed for speed and precision.</p>
+</div>
+
+
+</div>
+
+</section>
+
+
+<section class="features">
+
+
+<h2>
+Why Pad Forge?
+</h2>
+
+
+<div class="feature-box">
+
+
+<div>
+🎮
+<h3>
+Premium Gaming Gear
+</h3>
+<p>
+High quality products for gamers
+</p>
+</div>
+
+
+
+<div>
+⚡
+<h3>
+Custom Controllers
+</h3>
+<p>
+Unique designs made for you
+</p>
+</div>
+
+
+
+<div>
+🚀
+<h3>
+UAE Delivery
+</h3>
+<p>
+Fast ordering through WhatsApp
+</p>
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+© 2026 Pad Forge UAE
+
+</footer>
+
+
+<script src="script.js"></script>
+<script src="home.js"></script>
 </body>
+
 </html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pad Forge Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">PAD <span>FORGE</span></div>
+</header>
+
+
+<div class="admin">
+
+<h1>Pad Forge Dashboard</h1>
+
+
+<input id="productName" placeholder="Product Name">
+
+<input id="productPrice" placeholder="Price AED">
+
+
+<label>
+Upload Product Image
+</label>
+
+<input 
+type="file" 
+id="productImage"
+accept="image/*"
+>
+
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+
+<h2>Your Products</h2>
+
+<div id="adminProducts"></div>
+
+
+</div>
+
+
+<script src="admin.js"></script>
+
+</body>
+</html>
